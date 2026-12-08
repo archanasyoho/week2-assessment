@@ -1,0 +1,39 @@
+text,category,cluster
+My invoice amount is incorrect,Billing,0
+I was charged twice,Billing,0
+I need my payment receipt,Billing,1
+My refund has not arrived,Billing,0
+Please update my billing address,Billing,0
+My subscription fee is high,Billing,0
+Payment failed but money was deducted,Billing,1
+I need last month's invoice,Billing,0
+Extra charges on my bill,Billing,0
+When is my payment due,Billing,1
+My card payment is pending,Billing,1
+I need a tax invoice,Billing,0
+Please check my payment status,Billing,1
+Application is crashing,Technical,0
+Website is loading slowly,Technical,0
+Unable to upload documents,Technical,0
+VPN connection is not working,Technical,0
+Mobile app is freezing,Technical,0
+I am getting a server error,Technical,0
+Unable to download reports,Technical,0
+Software installation failed,Technical,0
+Database connection error,Technical,0
+Notifications are not working,Technical,0
+Application shows a blank screen,Technical,0
+Unable to sync files,Technical,0
+System is not responding,Technical,0
+I forgot my password,Account,0
+My account is locked,Account,2
+I need to change my email address,Account,0
+Username is not recognized,Account,0
+I want to update my profile,Account,0
+Please activate my account,Account,2
+I need to change my phone number,Account,0
+Help me recover my username,Account,0
+I need a new employee login,Account,0
+Please update my account permissions,Account,2
+I want to deactivate my account,Account,2
+I cannot access my profile,Account,0

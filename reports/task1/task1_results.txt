@@ -1,0 +1,43 @@
+Task 1 - Data Audit and Model Evaluation
+
+DATA AUDIT
+Raw rows: 46
+Clean rows: 38
+Missing values before cleaning: 5
+Missing percentage: 5.43%
+Duplicate rows before cleaning: 6
+Duplicate rows after cleaning: 0
+Missing values after cleaning: 0
+
+BASELINE MODEL
+Most common training category: Account
+Baseline accuracy: 0.25
+Baseline macro F1: 0.13
+Baseline confusion matrix:
+[[2 0 0]
+ [3 0 0]
+ [3 0 0]]
+
+TF-IDF + LOGISTIC REGRESSION
+Model accuracy: 0.75
+Model macro F1: 0.78
+Model confusion matrix:
+[[2 0 0]
+ [0 2 1]
+ [0 1 2]]
+
+MISCLASSIFIED TICKETS
+Number of misclassified tickets: 2
+1. Software installation failed | Actual: Technical | Predicted: Billing | Reason: The ticket wording may contain terms that overlap with another support category.
+2. My subscription fee is high | Actual: Billing | Predicted: Technical | Reason: The ticket wording may contain terms that overlap with another support category.
+
+KMEANS CLUSTER COMPARISON
+category  Account  Billing  Technical
+cluster                              
+0               8        8         13
+1               0        5          0
+2               4        0          0
+
+Cluster 0 contains 29 tickets; its largest category is Technical.
+Cluster 1 contains 5 tickets; its largest category is Billing.
+Cluster 2 contains 4 tickets; its largest category is Account.

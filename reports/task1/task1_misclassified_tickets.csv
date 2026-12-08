@@ -1,0 +1,3 @@
+text,actual_category,predicted_category
+Software installation failed,Technical,Billing
+My subscription fee is high,Billing,Technical
